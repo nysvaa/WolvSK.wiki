@@ -1,3 +1,3 @@
-[General](https://github.com/Nashoba24/WolvSK/wiki/General)
+### [General](https://github.com/Nashoba24/WolvSK/wiki/General)
 
-[Plugin WolvMC](https://github.com/Nashoba24/WolvSK/wiki/WolvMC)
+### [Plugin WolvMC](https://github.com/Nashoba24/WolvSK/wiki/WolvMC)
