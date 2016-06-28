@@ -14,4 +14,4 @@
 
 * (teamspeak|ts[3])[ server] poke[ client] %string% with (message|msg) %string%
 
-* (teamspeak|ts[3])[ server][ send] (private|pv) (message|msg) %string%[ to][ client] %string%
+* (teamspeak|ts[3])[ server]\[ send\] (private|pv) (message|msg) %string%[ to][ client] %string%
