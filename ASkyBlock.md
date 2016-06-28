@@ -16,13 +16,13 @@
 
 ## Conditions
 
-* %player% has[ a[n]] (asb|askyblock) island
+* %player% has\[ a\[n\]\] (asb|askyblock) island
 
-* %player% (has|is in)[ a[n]] (asb|askyblock) team
+* %player% (has|is in)\[ a\[n\]\] (asb|askyblock) team
 
 * %player% is (asb|askyblock) coop
 
-* there is [a[n]] (asb|askyblock) island at %location%
+* there is \[a\[n\]\] (asb|askyblock) island at %location%
 
 ## Effects
 
