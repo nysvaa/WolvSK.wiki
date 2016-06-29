@@ -1,8 +1,8 @@
 ## Events
 
-* [on] [user] (balance|money) (update|change)
+* [on] \[user\] (balance|money) (update|change)
 
-* [on] afk [status] (change|toggle)
+* [on] afk \[status\] (change|toggle)
 
 ## Conditions
 
