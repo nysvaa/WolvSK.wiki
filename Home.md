@@ -1,4 +1,4 @@
-### [General](https://github.com/Nashoba24/WolvSK/wiki/General)
+### [Misc](https://github.com/Nashoba24/WolvSK/wiki/Misc)
 
 ### [Plugin WolvMC](https://github.com/Nashoba24/WolvSK/wiki/WolvMC)
 
