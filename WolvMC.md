@@ -32,11 +32,11 @@
 
 * mission %text% of %player%
 
-* race of %player%, %player%['s] race
+* race of %player% **OR** %player%['s] race
 
 * prefix of race %string%
 
-* play[ ]time of %player%, %player%['s] play[ ]time
+* play[ ]time of %player% **OR** %player%['s] play[ ]time
 
 * missions of race %text%
 
@@ -48,10 +48,10 @@
 
 * race for [mission ]%text%
 
-* change[s][ left] of %player%, %player%['s] change[s][ left]
+* change[s][ left] of %player% **OR** %player%['s] change[s][ left]
 
 * all race[s]
 
-* c[ustom ]prefix of %player%, %player%['s] c[ustom ]prefix
+* c[ustom ]prefix of %player% **OR** %player%['s] c[ustom ]prefix
 
 * cooldown (message|msg) for %integer% sec[ond][s]
