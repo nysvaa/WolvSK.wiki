@@ -6,7 +6,7 @@
 
 ## Effects
 
-* (teamspeak|ts[3]) [server] connect to %string% with user %string% and (login|credentials) %string%, %string% [on query port %integer%]
+* (teamspeak|ts[3]) [server] [debug] connect to %string% with user %string% and (login|credentials) %string%, %string% [on query port %integer%]
 
 * (teamspeak|ts[3]) [server] disconnect
 
