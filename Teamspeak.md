@@ -30,7 +30,7 @@
 
 * (teamspeak|ts[3]) ip of [client] %string%
 
-* (teamspeak|ts[3]) [client[s]] correspond[ing][s] to ip %string%, (teamspeak|ts[3]) ip[s] correspond[ing][s] to %string%
+* (teamspeak|ts[3]) [client[s]] correspond[ing][s] to ip %string% **OR** (teamspeak|ts[3]) ip[s] correspond[ing][s] to %string%
 
 * (teamspeak|ts[3]) (nickname|nick|name) of [client] %string%
 
