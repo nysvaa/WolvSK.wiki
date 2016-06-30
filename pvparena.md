@@ -30,7 +30,7 @@
 
 * ([pvp[ ]]arena|pa) %string%
 
-* ([pvp[ ]]arena|pa) of %player%, %player%['s] ([pvp[ ]]arena|pa)
+* ([pvp[ ]]arena|pa) of %player% **OR** %player%\['s\] ([pvp[ ]]arena|pa)
 
 ## Types
 
