@@ -14,8 +14,8 @@
 
 ## Expressions
 
-* homes of %player%, %player%['s] homes
+* homes of %player% **OR** %player%['s] homes
 
-* home [%string%] of %player%, %player%['s] home [%string%]
+* home [%string%] of %player% **OR** %player%['s] home [%string%]
 
-* log[ ]out [location] of %player%, %player%['s] log[ ]out [location]
+* log[ ]out [location] of %player% **OR** %player%['s] log[ ]out [location]
