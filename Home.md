@@ -1,9 +1,13 @@
 ### [Misc](https://github.com/Nashoba24/WolvSK/wiki/Misc)
 
-### [Plugin WolvMC](https://github.com/Nashoba24/WolvSK/wiki/WolvMC)
-
 ### [Plugin ASkyBlock](https://github.com/Nashoba24/WolvSK/wiki/ASkyBlock)
 
-### [TeamSpeak](https://github.com/Nashoba24/WolvSK/wiki/Teamspeak)
+### [Plugin Essentials](https://github.com/Nashoba24/WolvSK/wiki/Essentials)
 
-### [Essentials](https://github.com/Nashoba24/WolvSK/wiki/Essentials)
+### [Plugin pvparena](https://github.com/Nashoba24/WolvSK/wiki/pvparena)
+
+### [Plugin SuperTrails](https://github.com/Nashoba24/WolvSK/wiki/SuperTrails)
+
+### [Plugin WolvMC](https://github.com/Nashoba24/WolvSK/wiki/WolvMC)
+
+### [TeamSpeak](https://github.com/Nashoba24/WolvSK/wiki/Teamspeak)
