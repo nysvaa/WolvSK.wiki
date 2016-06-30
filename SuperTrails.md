@@ -14,7 +14,7 @@ _PS:_ Color can be "white", "black", "red", "yellow", "green", "blue" or "purple
 
 ## Expressions
 
-* (trail[s]|wing[s]) of %player% **OR** %player%['s] (trail[s]|wing[s])
+* (trail[s]|wing[s]) of %player% **OR** %player%\['s\] (trail[s]|wing[s])
 
 * wing[s] color %integer% of %player% **OR** color %integer% of wing[s] of %player% **OR** %player%\['s\] wing[s] color %integer%
 
