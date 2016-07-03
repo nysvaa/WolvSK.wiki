@@ -6,7 +6,7 @@
 
 ## Expressions
 
-* name of %block%, %block%['s] name
+* name of %block% **OU** %block%['s] name
 
 * country of %player% **OU** %player%['s] country
 
