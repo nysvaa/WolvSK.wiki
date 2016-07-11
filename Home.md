@@ -4,6 +4,8 @@
 
 ### [Plugin Essentials](https://github.com/Nashoba24/WolvSK/wiki/Essentials)
 
+### [Plugin GuardianBeamAPI](https://github.com/Nashoba24/WolvSK/wiki/GuardianBeamAPI)
+
 ### [Plugin pvparena](https://github.com/Nashoba24/WolvSK/wiki/pvparena)
 
 ### [Plugin SuperTrails](https://github.com/Nashoba24/WolvSK/wiki/SuperTrails)
