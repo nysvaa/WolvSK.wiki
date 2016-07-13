@@ -22,7 +22,7 @@
 
 * open change inv[entory] to %player%
 
-* open chhoose inv[entory] to %player%
+* open choose inv[entory] to %player%
 
 * save data[s] of %player%
 
