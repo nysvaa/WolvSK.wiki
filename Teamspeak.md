@@ -24,7 +24,7 @@
 
 ## Expressions
 
-* (teamspeak|ts[3]) id of [client]%string%
+* (teamspeak|ts[3]) id of [client] %string%
 
 * (teamspeak|ts[3]) description of [client] %string%
 
