@@ -34,4 +34,4 @@
 
 ## Types
 
-* arena
+* pvparena
