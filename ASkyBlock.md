@@ -6,6 +6,8 @@
 
 * asb[ island] leave
 
+* asb[ island] join
+
 * asb[ island] enter
 
 * asb[ island] exit
