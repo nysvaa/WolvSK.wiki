@@ -8,6 +8,8 @@
 
 * asb[ island] enter
 
+* asb[ island] exit
+
 * asb[ island] level[ change]
 
 * asb new[ island]
