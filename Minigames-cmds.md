@@ -15,5 +15,7 @@ Permissions:
 * wolvsk.<minigame name>.remove
 * wolvsk.<minigame name>.settime
 
+
+
 * wolvsk.<minigame name>.player
 * wolvsk.<minigame name>.admin
