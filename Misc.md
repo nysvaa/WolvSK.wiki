@@ -25,3 +25,11 @@
 * power of %block% **OR** %block%['s] power
 
 * cooldown [left] [time] %string% **OR** cooldown [left] [time] %string% of %player%
+
+* (number of player[s]|player[s] count) (on|in|of) server [with ip] %string%
+
+* max[imum] [of] player\[s] (on|in|of|for) server [with ip] %string%
+
+* motd (of|for) server [with ip] %string%
+
+* version (of|for) server[ with ip] %string%
