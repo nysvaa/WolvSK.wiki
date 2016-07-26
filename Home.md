@@ -1,3 +1,5 @@
+### [Minigames](https://github.com/Nashoba24/WolvSK/wiki/Minigames)
+
 ### [Misc](https://github.com/Nashoba24/WolvSK/wiki/Misc)
 
 ### [Plugin ASkyBlock](https://github.com/Nashoba24/WolvSK/wiki/ASkyBlock)
