@@ -10,7 +10,7 @@
 * %arena% is started
 
 ## Effects
-* create [a] (minigame|mg) [named] %string% with (command|cmd) %string% and prefix %string%
+* create \[a] (minigame|mg) [named] %string% with (command|cmd) %string% and prefix %string%
 * start %arena%
 * stop %arena%
 * make %player% join %arena%
