@@ -13,7 +13,7 @@ Permissions:
 * wolvsk.(minigame name).setmax
 * wolvsk.(minigame name).list
 * wolvsk.(minigame name).remove
-* wolvsk.(minigame name).settime
+* wolvsk.(minigame name).settimer
 
 
 * wolvsk.(minigame name).player
