@@ -14,6 +14,4 @@
 
 ### [Plugin WolvMC](https://github.com/Nashoba24/WolvSK/wiki/WolvMC)
 
-### [Server Ping](https://github.com/Nashoba24/WolvSK/wiki/Ping)
-
 ### [TeamSpeak](https://github.com/Nashoba24/WolvSK/wiki/Teamspeak)
