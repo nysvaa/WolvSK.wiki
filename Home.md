@@ -8,6 +8,8 @@
 
 ### [Plugin GuardianBeamAPI](https://github.com/Nashoba24/WolvSK/wiki/GuardianBeamAPI)
 
+### [Plugin PlayerPoints](https://github.com/Nashoba24/WolvSK/wiki/PlayerPoints)
+
 ### [Plugin pvparena](https://github.com/Nashoba24/WolvSK/wiki/pvparena)
 
 ### [Plugin SuperTrails](https://github.com/Nashoba24/WolvSK/wiki/SuperTrails)
