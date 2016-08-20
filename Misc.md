@@ -33,3 +33,11 @@
 * motd (of|for) server [with ip] %string%
 
 * version (of|for) server[ with ip] %string%
+
+* [a] random uuid
+
+* [a] random license code
+
+* [a] random alpha[ ]numeric[al] (text|string) of length %integer%
+
+* %objects% (sorted|in order)
